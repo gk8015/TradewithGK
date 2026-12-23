@@ -1,0 +1,14 @@
+interface:
+  display_name: TradewithGK
+  short_description: Course-grounded SMC analysis, visual checks and tests
+  default_prompt: Use $tradewithgk to map structure and explain the qualifying
+    entry model.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

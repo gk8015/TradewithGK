@@ -20,7 +20,7 @@ Example prompt:
 
 ## Project scope
 
-This is an independent study and research aid inspired by Trading Hub 3.0. It is not an official course product or endorsed by its author. No proprietary course PDF, video, screenshots, or detailed private study log are distributed. The included rule index and engineering fixtures are simplified research notes, not a substitute for the original course. Users should consult materials they are authorized to access for precise source verification.
+It is not an official course product or endorsed by its author. No proprietary course PDF, video, screenshots, or detailed private study log are distributed. The included rule index and engineering fixtures are simplified research notes, not a substitute for the original course. Users should consult materials they are authorized to access for precise source verification.
 
 No live trade execution or verified strategy performance is included. Educational research only; not financial advice.
 
